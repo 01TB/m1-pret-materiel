@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Équipements | Prêt de matériel</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="container">
+  <header class="d-flex justify-content-between align-items-center my-3">
+    <div class="btn-group">
+        <a href="#" class="btn btn-primary active" aria-current="page">Retour à la liste</a>
+    </div>
+    <button id="themeToggle" type="button" class="btn btn-outline-secondary" aria-pressed="false">
+        Mode sombre
+    </button>
+  </header>
+
+
+  <main>
+    <h2>Détails de l'équipement</h2>
+    <div class="card" style="width: 30rem;">
+        <div class="card-body">
+            <div class="row">
+                <div class="col">
+                    <p class="card-text"><strong>Référence :</strong> VP-001</p>
+                </div>
+                <div class="col">
+                    <p class="card-text"><strong>Désignation :</strong> Vidéoprojecteur</p>
+                </div>
+                <div class="col">
+                    <p class="card-text"><strong>État :</strong> Disponible</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <p class="card-text"><strong>Salle :</strong> Salle 1</p>
+                </div>
+                <div class="col">
+                    <p class="card-text">acheté en 2003</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <table class="table table-striped table-hover">
+      <thead>
+        <tr>
+          <th>Emprunteur</th>
+          <th>Période</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Rakoto</td>
+          <td>12/11 - 14/11</td>
+        </tr>
+        <tr>
+          <td>Rasoa</td>
+          <td>03/11 - 05/11</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer class="container text-center">
+    <div class="row justify-content-md-center">
+        <p class="h6">© 2026 ITUniversity</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const root = document.documentElement;
+    const btn = document.getElementById("themeToggle");
+    const saved = localStorage.getItem("bs-theme") || "light";
+
+    const applyTheme = (theme) => {
+        root.setAttribute("data-bs-theme", theme);
+        btn.textContent = theme === "dark" ? "Mode clair" : "Mode sombre";
+        btn.setAttribute("aria-pressed", String(theme === "dark"));
+        localStorage.setItem("bs-theme", theme);
+    };
+
+    applyTheme(saved);
+    btn.addEventListener("click", () => applyTheme(root.getAttribute("data-bs-theme") === "dark" ? "light" : "dark"));
+  </script>
+
+</body>
+</html>
