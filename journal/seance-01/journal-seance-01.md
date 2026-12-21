@@ -5,7 +5,7 @@
 | **Numéro ETU** | ETU003166 |
 | **Nom et prénom** | RAMANANKIRAHINA Tsitohaina Berthin |
 | **Date** | 21/12/2026 |
-| **Durée réelle** | |
+| **Durée réelle** | 2h20 |
 | **Dépôt public** | https://github.com/01TB/renforcement-ETU003166 |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
 | **Dernier commit** | |
