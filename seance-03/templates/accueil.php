@@ -1,0 +1,1 @@
+<p>Bonjour <?= e($nom) ?></p>
